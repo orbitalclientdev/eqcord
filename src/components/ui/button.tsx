@@ -2,7 +2,7 @@ import { cn } from "@/lib/utils";
 import { ButtonHTMLAttributes, forwardRef } from "react";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-    variant?: "default" | "primary" | "destructive" | "ghost";
+    variant?: "default" | "primary" | "destructive" | "ghost" | "outline";
     size?: "default" | "sm" | "lg" | "icon";
 }
 
@@ -22,6 +22,8 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
                             variant === "destructive",
                         "hover:bg-dc-hover text-dc-text-secondary hover:text-dc-text-primary":
                             variant === "ghost",
+                        "border border-dc-border bg-transparent hover:bg-dc-hover text-dc-text-primary":
+                            variant === "outline",
                     },
                     {
                         "h-10 px-4 py-2": size === "default",
