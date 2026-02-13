@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --dc-bg-primary: #313338;
+  --dc-bg-secondary: #2b2d31;
+  --dc-bg-tertiary: #1e1f22;
+  --dc-bg-sidebar: #2b2d31;
+  --dc-bg-chat-input: #383a40;
+  --dc-text-primary: #f2f3f5;
+  --dc-text-secondary: #b5bac1;
+  --dc-text-muted: #949ba4;
+  --dc-accent: #5865f2;
+  --dc-accent-hover: #4752c4;
+  --dc-green: #23a559;
+  --dc-red: #da373c;
+  --dc-border: #3f4147;
+  --dc-hover: #35373c;
+  --dc-server-bg: #1e1f22;
+}
+
+@theme inline {
+  --color-dc-bg-primary: var(--dc-bg-primary);
+  --color-dc-bg-secondary: var(--dc-bg-secondary);
+  --color-dc-bg-tertiary: var(--dc-bg-tertiary);
+  --color-dc-bg-sidebar: var(--dc-bg-sidebar);
+  --color-dc-bg-chat-input: var(--dc-bg-chat-input);
+  --color-dc-text-primary: var(--dc-text-primary);
+  --color-dc-text-secondary: var(--dc-text-secondary);
+  --color-dc-text-muted: var(--dc-text-muted);
+  --color-dc-accent: var(--dc-accent);
+  --color-dc-accent-hover: var(--dc-accent-hover);
+  --color-dc-green: var(--dc-green);
+  --color-dc-red: var(--dc-red);
+  --color-dc-border: var(--dc-border);
+  --color-dc-hover: var(--dc-hover);
+  --color-dc-server-bg: var(--dc-server-bg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--dc-bg-primary);
+  color: var(--dc-text-primary);
+  font-family: "gg sans", "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dc-bg-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--dc-bg-tertiary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #111214;
+}
+
+/* Clerk theme overrides */
+.cl-internal-b3fm6y {
+  background-color: var(--dc-bg-primary) !important;
+}
